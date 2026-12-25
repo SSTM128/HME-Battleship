@@ -1,0 +1,1 @@
+"""Local two-player game."""
